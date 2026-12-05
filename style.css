@@ -20,14 +20,14 @@ header {
   padding: 2rem;
 }
 
-/* Cria uma linha bem sutil e fina na bordinha inferior */
+
 header::after {
   content: "";
   position: absolute;
   bottom: 0;
   left: 50%;
   transform: translateX(-50%);
-  width: 40px; /* Linha curta e minimalista */
+  width: 40px; 
   height: 1px;
   background-color: rgba(255, 255, 255, 0.2);
 }
